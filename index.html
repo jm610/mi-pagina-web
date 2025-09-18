@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IgniteMotors - Superautos de lujo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <div class="container mt-5">
+    <h2 class="mb-4 text-center">IgniteMotors</h2>
+
+    <!-- Inputs + Botón -->
+    <div class="row mb-4">
+      <div class="col-md-4 mb-2">
+        <input type="text" id="imgTitle" class="form-control" placeholder="Nombre del auto">
+      </div>
+      <div class="col-md-4 mb-2">
+        <input type="text" id="imgUrl" class="form-control" placeholder="URL de la imagen">
+      </div>
+      <div class="col-md-2 mb-2">
+        <input type="number" id="imgPrice" class="form-control" placeholder="Precio">
+      </div>
+      <div class="col-md-2 mb-2">
+        <button id="btnAdd" class="btn btn-success w-100">Agregar Auto</button>
+      </div>
+    </div>
+
+    <!-- Contenedor de la galería -->
+    <!-- Contenedor de la galería -->
+<div id="gallery" class="row g-4">
+
+  <!-- Card 1: Mclaren -->
+  <div class="col-md-4">
+    <div id="card1" class="card">
+      <img src="C:\Users\Lenovo ThinkPad\OneDrive\Documentos\Manipulacion Carp\IMG\Mclaren Senna.jpg" class="card-img-top" alt="Mclaren Senna">
+      <div class="card-body text-center">
+        <h5 id="title1" class="card-title">Mclaren Senna</h5>
+        <p id="text1" class="card-text">Precio: $915,727</p>
+        <p id="extra1" class="card-text hidden-text">¡Mclaren Senna Seleccionado ✅!</p>
+        <button id="select1" class="btn btn-primary">Seleccionar</button>
+        <button id="remove1" class="btn btn-danger">Retirar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2: Ferrari -->
+  <div class="col-md-4">
+    <div id="card2" class="card">
+      <img src="C:\Users\Lenovo ThinkPad\OneDrive\Documentos\Manipulacion Carp\IMG\ferrari-488-pista_241021_0824.jpg" class="card-img-top" alt="Ferrari 488 Pista">
+      <div class="card-body text-center">
+        <h5 id="title2" class="card-title">Ferrari 488 Pista</h5>
+        <p id="text2" class="card-text">Precio: $1,050,000</p>
+        <p id="extra2" class="card-text hidden-text">¡Ferrari 488 Pista Seleccionado ✅!</p>
+        <button id="select2" class="btn btn-primary">Seleccionar</button>
+        <button id="remove2" class="btn btn-danger">Retirar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3: Lamborghini -->
+  <div class="col-md-4">
+    <div id="card3" class="card">
+      <img src="C:\Users\Lenovo ThinkPad\OneDrive\Documentos\Manipulacion Carp\IMG\images.jpeg" class="card-img-top" alt="Lamborghini Aventador">
+      <div class="card-body text-center">
+        <h5 id="title3" class="card-title">Porsche 911 GT3 RS</h5>
+        <p id="text3" class="card-text">Precio: $850,000</p>
+        <p id="extra3" class="card-text hidden-text">¡Porsche 911 GT3 RS Seleccionado ✅!</p>
+        <button id="select3" class="btn btn-primary">Seleccionar</button>
+        <button id="remove3" class="btn btn-danger">Retirar</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+  <!-- Contador flotante -->
+  <div id="selectedCounter">Autos seleccionados: 0</div>
+
+  <!-- Toast -->
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 9999">
+    <div id="toast" class="toast align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div id="toastMessage" class="toast-body d-flex align-items-center gap-2"></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
